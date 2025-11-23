@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    overflow: hidden;
+    animation: shakebody linear 5s infinite;
+}
+.sky{
+    height: 100vh;
+    width: 100%;
+    background-image: url(sky.png);
+    position: absolute;
+    background-size: cover;
+    top: 0;
+    left: 0;
+}
+
+.trees{
+    height: 100vh;
+    width: 100%;
+    background-image: url(trees.png);
+    background-size: cover;
+    position: absolute;
+    top: -144px;
+    left: 0;
+}
+.track{
+    height: 60vh;
+    width: 800vw;
+    background-image: url(track.png);
+    position: absolute;
+    top: 70vh;
+    left: 0;
+    background-repeat: repeat-x;
+    animation: carMove linear 5s infinite;
+}
+
+
+/**==Button Styling==*/
+.controls{
+    text-align: center;
+    margin-top: 20px;
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    z-index: 999;
+}
+
+#startButton, #stopButton {
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+#startButton {
+    background-color: blue;
+    color: blanchedalmond;
+}
+
+#stopButton {
+    background-color: aqua;
+    color: blanchedalmond;
+}
+
+.car{
+    height: 100px;
+    width: 380px;
+    background-image: url(car_body.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 290px;
+    bottom: 28vh;
+    animation: shake linear .3s infinite;
+}
+
+.wheel1 img{
+    width: 73px;
+    position: relative;
+    top: 39px; 
+    left: 45px;
+    animation: wheelRotation linear .15s infinite;
+}
+
+
+.wheel2 img{
+    width: 77px;
+    position: relative;
+    top: -39px;
+    left: 233px;
+    animation: wheelRotation linear .15s infinite;
+}
+
+
+@keyframes wheelRotation
+{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes carMove
+{
+    100%{
+        transform: translateX(-500vw);
+    }
+}
+
+@keyframes shake
+{
+    0%{
+        transform: translateY(-5px);
+    }
+    50%{
+        transform: translateY(5px);
+    }
+    100%{
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes shakebody
+{
+    0%{
+        transform: translateY(-10px);
+    }
+    50%{
+        transform: translateY(10px);
+    }
+    100%{
+        transform: translateY(-10px);
+    }
+}
